@@ -48,7 +48,7 @@ different languages. Manual translation is slow and not scalable.
 
 2. Open the notebook:
 
-    jupyter notebook language_translation.ipynb
+    jupyter notebook "language Translation System.ipynb"
 
 3. Run all cells and start translating
 
@@ -65,4 +65,5 @@ Language-Translation-System/
 - Translations may not be 100% accurate
 - User input is not stored
 - Not recommended for legal or medical use without verification
+
 
